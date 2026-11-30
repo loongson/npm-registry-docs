@@ -8,7 +8,8 @@ Continue CLI（命令 `cn`）是 Continue 的终端编码智能体，与 IDE 插
 
 **版本说明：**
 
-- **可用版本**：1.5.47
+- **最新版本**：1.5.47
+- **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **Node.js 版本要求**：≥ 20
 - **支持 ABI**：支持 ABI1.0 | ABI2.0
 

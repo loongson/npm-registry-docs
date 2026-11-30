@@ -1,6 +1,6 @@
 # AI Agent专题文档 :fire:
 
-注意：工具包分 ABI1.0、ABI2.0 移植版本，安装前请确认当前 LoongArch 系统 ABI 版本，查看方法参考：[查看系统 ABI 版本方法](../README.md)，请留意各软件包标注的 ABI 支持范围。
+⚠️注意：工具包分 ABI1.0、ABI2.0 移植版本，安装前请确认当前 LoongArch 系统 ABI 版本，查看方法参考：[查看系统 ABI 版本方法](../README.md)，请留意各软件包标注的 ABI 支持范围。LoongArch AI Agent 工具支持版本统计详见：[ai-agent_versions.md](../stats/ai-agent_versions.md)
 
 ## 文档导航
 

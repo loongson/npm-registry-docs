@@ -8,7 +8,8 @@ OpenCode 是一款开源终端 AI 编码智能体，可结合项目代码上下�
 
 **版本说明：**
 
-- **可用版本**：1.17.11、1.19.0、2.2.5、2.3.2
+- **最新版本**：2.3.2（`@opencode/cli`）
+- **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **Node.js 版本要求**：≥ 18
 - **支持 ABI**：仅 ABI2.0
 

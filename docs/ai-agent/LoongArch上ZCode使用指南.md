@@ -10,7 +10,8 @@ ZCode 是智谱（Z.ai）推出的桌面版 AI 编程客户端，内置 Agent �
 
 **版本说明：**
 
-- **可用版本**：4.0.0
+- **最新版本**：4.0.0
+- **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **支持 ABI**：ABI1.0 | ABI2.0
 
 ## 一、安装

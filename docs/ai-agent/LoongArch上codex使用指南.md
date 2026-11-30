@@ -8,7 +8,8 @@ Codex 是 OpenAI 官方的编码智能体（Codex CLI），以终端 TUI 交互�
 
 **版本说明：**
 
-- **可用版本**：0.148.0、0.154.0、0.164.0
+- **最新版本**：0.164.0
+- **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **支持 ABI**：仅 ABI2.0
 
 ## 一、配置 LoongArch npm 仓库
