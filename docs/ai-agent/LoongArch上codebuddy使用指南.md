@@ -8,7 +8,7 @@ CodeBuddy Code 是一个智能编程助手，终端命令为 `codebuddy`（简�
 
 **版本说明：**
 
-- **最新版本**：2.187.0
+- **最新版本**：2.188.0
 - **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **支持 ABI**：支持 ABI1.0 | ABI2.0
 
