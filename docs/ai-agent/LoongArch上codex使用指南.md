@@ -1,4 +1,4 @@
-# LoongArch 上 codex 使用指南
+# LoongArch上codex使用指南
 
 Codex 是 OpenAI 官方的编码智能体（Codex CLI），以终端 TUI 交互为主。直接运行在你的电脑上：在终端中阅读、修改代码，执行命令、跑测试，并完成代码评审、对接 MCP 工具；原生支持 OpenAI、Azure 等服务，也可接入兼容 Responses 协议的第三方模型网关。Codex 包含 CLI、VSCode 插件、网页端等多种形态，本文档仅介绍 LoongArch 平台下的 CLI 使用方式。
 

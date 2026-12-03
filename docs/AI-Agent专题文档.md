@@ -9,6 +9,7 @@
 - [LoongArch上codebuddy使用指南](./ai-agent/LoongArch上codebuddy使用指南.md)
 - [LoongArch上codex使用指南](./ai-agent/LoongArch上codex使用指南.md)
 - [LoongArch上continue-cli使用指南](./ai-agent/LoongArch上continue-cli使用指南.md)
+- [LoongArch上deepseek-desktop使用指南](./ai-agent/LoongArch上deepseek-desktop使用指南.md)
 - [LoongArch上deepseek-harness使用指南](./ai-agent/LoongArch上deepseek-harness使用指南.md)
 - [LoongArch上openclaw使用指南](./ai-agent/LoongArch上openclaw使用指南.md)
 - [LoongArch上opencode使用指南](./ai-agent/LoongArch上opencode使用指南.md)

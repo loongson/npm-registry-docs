@@ -6,11 +6,10 @@ ZCode 是智谱（Z.ai）推出的桌面版 AI 编程客户端，内置 Agent �
 
 插件仓库：[https://github.com/zai-org/zcode-plugins](https://github.com/zai-org/zcode-plugins)
 
-下载地址：[https://github.com/Xiao-Tao/ZCode/releases/tag/v4.0.0](https://github.com/Xiao-Tao/ZCode/releases/tag/v4.0.0)
-
 **版本说明：**
 
 - **最新版本**：4.0.0
+- **安装包下载**：[ABI1.0 deb 包](https://github.com/Xiao-Tao/ZCode/releases/download/v4.0.0/ZCode-4.0.0-linux-ABI1.0-loongarch64.deb) | [ABI2.0 deb 包](https://github.com/Xiao-Tao/ZCode/releases/download/v4.0.0/ZCode-4.0.0-linux-loong64.deb) | [ABI2.0 rpm 包](https://github.com/Xiao-Tao/ZCode/releases/download/v4.0.0/ZCode-4.0.0-linux-loongarch64.rpm)
 - **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **支持 ABI**：ABI1.0 | ABI2.0
 
@@ -30,13 +29,13 @@ $ LC_ALL=C readelf -h /bin/bash | grep Flags: | awk -F' ' '{ print $2 }'
 
 ```sh
 # ABI1.0（deb 系）
-$ wget https://github.com/Xiao-Tao/ZCode/releases/download/v4.0.0/ZCode-4.0.0-linux-ABI1.0-loongarch64.deb
+$ wget -c https://github.com/Xiao-Tao/ZCode/releases/download/v4.0.0/ZCode-4.0.0-linux-ABI1.0-loongarch64.deb
 
 # ABI2.0（deb 系）
-$ wget https://github.com/Xiao-Tao/ZCode/releases/download/v4.0.0/ZCode-4.0.0-linux-loong64.deb
+$ wget -c https://github.com/Xiao-Tao/ZCode/releases/download/v4.0.0/ZCode-4.0.0-linux-loong64.deb
 
 # ABI2.0（rpm 系）
-$ wget https://github.com/Xiao-Tao/ZCode/releases/download/v4.0.0/ZCode-4.0.0-linux-loongarch64.rpm
+$ wget -c https://github.com/Xiao-Tao/ZCode/releases/download/v4.0.0/ZCode-4.0.0-linux-loongarch64.rpm
 ```
 
 下载后建议核对 sha256 防止下错或包不完整：

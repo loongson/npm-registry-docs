@@ -15,7 +15,7 @@ OpenClaw 是开源本地 AI 智能体框架，遵循 Lobster 理念，可跨系�
 
 ## 一、使用 nvm 安装 Node.js
 
-ABI2.0 可安装版本清单参考：[ABI2.0 支持的 Node.js 版本清单](../stats/abi2.0_nodejs_supported_versions.md)
+ABI2.0 可安装版本清单参考：[ABI2.0 支持的 Node.js 版本清单](../../stats/abi2.0_nodejs_supported_versions.md)
 
 1. 安装 nvm：
 
