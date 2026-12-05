@@ -8,7 +8,7 @@ Pi 是一个极简、可扩展的 AI 智能体运行框架（agent harness），
 
 **版本说明：**
 
-- **最新版本**：1.7.0
+- **最新版本**：1.8.0
 - **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **Node.js 版本要求**：≥ 22.19.0
 - **支持 ABI**：支持 ABI1.0 | ABI2.0

@@ -8,7 +8,7 @@ Qwen Code 是阿里通义团队开源的终端 AI 编码智能体（基于 Gemin
 
 **版本说明：**
 
-- **最新版本**：0.29.1
+- **最新版本**：0.29.4
 - **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **Node.js 版本要求**：≥ 22
 - **支持 ABI**：支持 ABI1.0 | ABI2.0

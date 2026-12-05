@@ -8,7 +8,7 @@ OpenClaw 是开源本地 AI 智能体框架，遵循 Lobster 理念，可跨系�
 
 **版本说明：**
 
-- **最新版本**：2026.11.13
+- **最新版本**：2026.12.2
 - **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **Node.js 版本要求**：推荐 Node.js 24+（2026.10.x 起要求 Node.js ≥ 24.22.1 或 ≥ 26.12.1）
 - **支持 ABI**：仅 ABI2.0
