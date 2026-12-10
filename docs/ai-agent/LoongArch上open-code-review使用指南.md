@@ -8,7 +8,7 @@ Open Code Review（OCR）是阿里开源的 AI 代码评审 CLI 工具，读取 
 
 **版本说明：**
 
-- **最新版本**：1.14.9
+- **最新版本**：1.14.10
 - **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **Git版本要求**： ≥ 2.41
 - **Node.js版本要求**： ≥ 18

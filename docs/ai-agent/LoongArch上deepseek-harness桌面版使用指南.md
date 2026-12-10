@@ -1,4 +1,4 @@
-# LoongArch上DeepSeek Harness桌面版使用指南
+# LoongArch上deepseek-harness桌面版使用指南
 
 DeepSeek Harness 桌面版（安装包名 DSH Tauri，可执行程序 `deepseek-harness-desktop`）是 DSH 的图形客户端。安装包内置 Harness 运行时、前端界面与内置插件，安装后开箱即用，无需额外配置 Node.js、npm 源。支持在界面内对话、读写工程文件、执行系统命令；接入方式提供 DeepSeek 账号登录（手机号验证码、微信扫码）以及 API Key 两种。
 
