@@ -8,7 +8,7 @@ OpenCode 是一款开源终端 AI 编码智能体，可结合项目代码上下�
 
 **版本说明：**
 
-- **最新版本**：2.4.3（`@opencode/cli`）
+- **最新版本**：2.5.1（`@opencode/cli`）
 - **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **Node.js 版本要求**：≥ 18
 - **支持 ABI**：仅 ABI2.0
@@ -26,16 +26,16 @@ $ npm set registry https://registry.loongnix.cn:5873
 配置好对应源后全局安装：
 
 ```sh
-$ npm install -g @opencode/cli@2.2.5
+$ npm install -g @opencode/cli@2.5.1
 ```
 
 安装完成后用 `opencode --version` 确认版本：
 
 ```
 $ opencode --version
-opencode v2.2.5
+opencode v2.5.1
 ```
-> 注意：2.x之后包名改为 `@opencode/cli`；1.17.11、1.19.0 旧版本包名是 `opencode-ai`，使用 `npm install -g opencode-ai@版本号` 安装。
+> 注意：2.x之后包名改为 `@opencode/cli`；1.17.11、1.19.0、1.19.6 旧版本包名是 `opencode-ai`，使用 `npm install -g opencode-ai@版本号` 安装。
 
 ## 三、启动 opencode
 
@@ -45,27 +45,53 @@ opencode v2.2.5
 $ opencode
 ```
 
-主界面由三部分组成：中间的 logo 与输入框、输入框下方的当前 agent 与模型，右下角显示当前版本：
+主界面由三部分组成：中间的 opencode 横幅与输入框、输入框下方的当前 agent 与模型（`Build · deepseek-v4.1-flash og`）、底部状态栏显示当前目录与快捷键，右下角显示当前版本：
 
 ![opencode 主界面](../../images/opencode-01.png)
 
 ## 四、配置大模型
 
-1. 在输入框输入 `/connect` 并回车，打开供应商列表：
+配置大模型有两种方式，任选其一：
 
-列表顶部是常用供应商（OpenCode、OpenCode Go、OpenAI、GitHub Copilot、Anthropic、Google 等），下面是完整供应商清单，右侧标注接入方式（如 `API key`），可直接输入关键字搜索：
+### 方式一：交互式连接
 
-![选择大模型供应商](../../images/opencode-02.png)
+1. 在 TUI 输入 `/connect`（或命令行执行 `opencode auth login`），打开集成列表：
 
-2. 以 OpenCode Go 订阅为例，选中后进入密钥输入界面，粘贴 API Key 回车提交：
+![选择集成](../../images/opencode-02.png)
 
-![输入 OpenCode Go 的 API Key](../../images/opencode-03.png)
+2. 以 OpenCode Go 订阅为例，选中 OpenCode 后选择登录方式：`OpenCode account`（账号登录）或 `API key (service account)`（服务账号 Key）。以 API key 为例，粘贴 Key 回车提交：
 
-3. 连接成功后，输入 `/models` 选择要使用的模型：
+![输入服务账号 API Key](../../images/opencode-03.png)
 
-面板分 `Recent`（最近使用）与完整列表；底部 `ctrl+a` 可继续连接集成、`ctrl+f` 收藏常用模型。选中即生效：
+3. 连接成功后，在 TUI 输入 `/models` 选择要使用的模型：
 
 ![选择模型](../../images/opencode-04.png)
+
+### 方式二：配置文件（config-only，内网 / 自建端点）
+
+直接编辑 `~/.config/opencode/opencode.json`，写入 OpenAI 兼容 provider 即可（`apiKey` 换成自己的）：
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "og": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "og",
+      "options": {
+        "baseURL": "http://127.0.0.1:8787/v1",
+        "apiKey": "<你的 API Key>"
+      },
+      "models": {
+        "deepseek-v4.1-flash": { "name": "deepseek-v4.1-flash" }
+      }
+    }
+  },
+  "model": "og/deepseek-v4.1-flash"
+}
+```
+
+保存后无需 `/connect`，`/models` 里会直接出现该 provider 的模型（2.4.1 起支持）。
 
 ## 五、开始使用
 
