@@ -1,4 +1,4 @@
-# LoongArch上continue-cli使用指南
+# LoongArch上Continue CLI使用指南
 
 Continue CLI（命令 `cn`）是 Continue 的终端编码智能体，与 IDE 插件、Continue Hub 共享配置，支持终端与 IDE 配置互通；默认采用 Anthropic 接口，兼容 OpenAI 协议，可接入国内大模型，无原生依赖，LoongArch 平台开箱可用。
 

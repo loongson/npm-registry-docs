@@ -1,4 +1,4 @@
-# LoongArch上pi使用指南
+# LoongArch上Pi使用指南
 
 Pi 是一个极简、可扩展的 AI 智能体运行框架（agent harness），理念是让 Pi 适配你的工作流，而不是反过来。默认开箱即用但不内置子代理、计划模式等特性，可用扩展、技能、提示词模板、主题自行定制，并打包成 Pi 包通过 npm 或 git 分发；它支持多种模型接入方式：账号登录、API Key、本地模型；使用形式也不局限于终端交互，同时支持 JSON 自动化输出、RPC 远程调用、TypeScript SDK 开发集成。
 
@@ -8,7 +8,7 @@ Pi 是一个极简、可扩展的 AI 智能体运行框架（agent harness），
 
 **版本说明：**
 
-- **最新版本**：1.9.0
+- **最新版本**：1.10.0
 - **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **Node.js 版本要求**：≥ 22.19.0
 - **支持 ABI**：支持 ABI1.0 | ABI2.0

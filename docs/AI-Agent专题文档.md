@@ -6,25 +6,25 @@
 
 ### AI 智能体工具（CLI）
 
-- [LoongArch上CodeBuddy使用指南](./ai-agent/LoongArch上codebuddy使用指南.md)
-- [LoongArch上Codex使用指南](./ai-agent/LoongArch上codex使用指南.md)
-- [LoongArch上Continue CLI使用指南](./ai-agent/LoongArch上continue-cli使用指南.md)
-- [LoongArch上DeepSeek Harness使用指南](./ai-agent/LoongArch上deepseek-harness使用指南.md)
-- [LoongArch上OpenClaw使用指南](./ai-agent/LoongArch上openclaw使用指南.md)
-- [LoongArch上OpenCode使用指南](./ai-agent/LoongArch上opencode使用指南.md)
-- [LoongArch上Pi使用指南](./ai-agent/LoongArch上pi使用指南.md)
-- [LoongArch上Qwen Code使用指南](./ai-agent/LoongArch上qwen-code使用指南.md)
+- [LoongArch上CodeBuddy使用指南](./ai-agent/LoongArch上CodeBuddy使用指南.md)
+- [LoongArch上Codex使用指南](./ai-agent/LoongArch上Codex使用指南.md)
+- [LoongArch上Continue CLI使用指南](./ai-agent/LoongArch上Continue%20CLI使用指南.md)
+- [LoongArch上DeepSeek Harness使用指南](./ai-agent/LoongArch上DeepSeek%20Harness使用指南.md)
+- [LoongArch上OpenClaw使用指南](./ai-agent/LoongArch上OpenClaw使用指南.md)
+- [LoongArch上OpenCode使用指南](./ai-agent/LoongArch上OpenCode使用指南.md)
+- [LoongArch上Pi使用指南](./ai-agent/LoongArch上Pi使用指南.md)
+- [LoongArch上Qwen Code使用指南](./ai-agent/LoongArch上Qwen%20Code使用指南.md)
 
 ### AI 编程 IDE 与桌面客户端
 
-- [LoongArch上DeepSeek Harness桌面版使用指南](./ai-agent/LoongArch上deepseek-harness桌面版使用指南.md)
+- [LoongArch上DeepSeek Harness桌面版使用指南](./ai-agent/LoongArch上DeepSeek%20Harness桌面版使用指南.md)
 - [LoongArch上Orca使用指南](./ai-agent/LoongArch上Orca使用指南.md)
-- [LoongArch上Qoder使用指南](./ai-agent/LoongArch上qoder使用指南.md)
+- [LoongArch上Qoder使用指南](./ai-agent/LoongArch上Qoder使用指南.md)
 - [LoongArch上ZCode使用指南](./ai-agent/LoongArch上ZCode使用指南.md)
 
 ### 代码评审工具
 
-- [LoongArch上Open Code Review使用指南](./ai-agent/LoongArch上open-code-review使用指南.md)
+- [LoongArch上Open Code Review使用指南](./ai-agent/LoongArch上Open%20Code%20Review使用指南.md)
 
 ### 本地 AI 模型
 

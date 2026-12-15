@@ -1,4 +1,4 @@
-# LoongArch上openclaw使用指南
+# LoongArch上OpenClaw使用指南
 
 OpenClaw 是开源本地 AI 智能体框架，遵循 Lobster 理念，可跨系统、跨平台落地执行实际任务。区别于普通对话 AI，它能够接入微信、Telegram、日程、GitHub 等应用，全天候在后台运行，接收自然语言指令，完成整理文件、编码、邮件管理、网页浏览等本机操作。
 
@@ -8,7 +8,7 @@ OpenClaw 是开源本地 AI 智能体框架，遵循 Lobster 理念，可跨系�
 
 **版本说明：**
 
-- **最新版本**：2026.12.7
+- **最新版本**：2026.12.11
 - **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **Node.js 版本要求**：推荐 Node.js 24+（2026.10.x 起要求 Node.js ≥ 24.22.1 或 ≥ 26.12.1）
 - **支持 ABI**：仅 ABI2.0

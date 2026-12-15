@@ -1,4 +1,4 @@
-# LoongArch上opencode使用指南
+# LoongArch上OpenCode使用指南
 
 OpenCode 是一款开源终端 AI 编码智能体，可结合项目代码上下文，通过自然语言指令完成代码理解、功能开发、问题排查、重构与测试等工作。它不绑定模型厂商，支持 Claude、GPT、DeepSeek、GLM 以及本地模型；内置 LSP 集成、多会话并行、会话分享能力，适用于日常开发与团队协作。
 

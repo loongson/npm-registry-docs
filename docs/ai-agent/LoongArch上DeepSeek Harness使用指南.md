@@ -1,4 +1,4 @@
-# LoongArch上deepseek-harness使用指南
+# LoongArch上DeepSeek Harness使用指南
 
 DeepSeek Harness（`dsh`）是 DeepSeek 开源的 agent harness，基于 Cordis 插件框架、采用「一切皆插件」的架构搭建智能体运行环境；提供 Web UI、TUI、后台服务三种运行形态，可接入 DeepSeek 官方模型，也兼容 OpenAI、Anthropic 协议网关，并支持 MCP、技能扩展、自动化任务与会话分享。
 
@@ -8,7 +8,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源的 agent harness，基于 Cordis 
 
 **版本说明：**
 
-- **最新版本**：0.2.2-rc.2（ABI1.0）／ 0.2.2-rc.5（ABI2.0）
+- **最新版本**：0.2.2-rc.2（ABI1.0）／ 0.3.0-rc.2（ABI2.0）
 - **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **Node.js 版本要求**：≥ v22.16.0（0.2.2-rc.1 起要求 ≥ v24.9.0）
 - **支持 ABI**：支持 ABI1.0 | ABI2.0

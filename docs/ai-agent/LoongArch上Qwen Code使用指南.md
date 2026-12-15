@@ -1,4 +1,4 @@
-# LoongArch上qwen-code使用指南
+# LoongArch上Qwen Code使用指南
 
 Qwen Code 是阿里通义团队开源的终端 AI 编码智能体（基于 Gemini CLI 架构演进），支持 OpenAI、Anthropic、Gemini、Qwen 多种协议，可接千问AI平台的 API Key、订阅账号，也支持第三方中转与本地模型（Ollama / vLLM），并自带子代理、技能、MCP 与记忆等能力。
 
@@ -8,7 +8,7 @@ Qwen Code 是阿里通义团队开源的终端 AI 编码智能体（基于 Gemin
 
 **版本说明：**
 
-- **最新版本**：0.29.8
+- **最新版本**：0.30.1
 - **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **Node.js 版本要求**：≥ 22
 - **支持 ABI**：支持 ABI1.0 | ABI2.0

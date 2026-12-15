@@ -1,4 +1,4 @@
-# LoongArch 上 open-code-review 使用指南
+# LoongArch上Open Code Review使用指南
 
 Open Code Review（OCR）是阿里开源的 AI 代码评审 CLI 工具，读取 git diff，通过可配置 LLM Agent 生成行级结构化评审意见，内置多语言安全与质量规则，兼容多家大模型接口。支持 `ocr scan` 全仓扫描；`ocr delegate` 委托模式可让 OCR 只负责规则与文件筛选，由外部 Agent 完成评审。
 
@@ -8,7 +8,7 @@ Open Code Review（OCR）是阿里开源的 AI 代码评审 CLI 工具，读取 
 
 **版本说明：**
 
-- **最新版本**：1.14.10
+- **最新版本**：1.14.13
 - **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **Git版本要求**： ≥ 2.41
 - **Node.js版本要求**： ≥ 18

@@ -1,4 +1,4 @@
-# LoongArch上codebuddy使用指南
+# LoongArch上CodeBuddy使用指南
 
 CodeBuddy Code 是一个智能编程助手，终端命令为 `codebuddy`（简写 `cbc`），深度集成到您的开发环境中，精准理解您的项目结构，通过自然语言交互帮助您高效编程——自动化重复任务、深度解析代码逻辑、优化开发工作流程。支持终端、IDE 无缝使用，让编程更智能、更高效。
 
@@ -8,7 +8,7 @@ CodeBuddy Code 是一个智能编程助手，终端命令为 `codebuddy`（简�
 
 **版本说明：**
 
-- **最新版本**：2.190.0
+- **最新版本**：2.191.1
 - **可用版本清单**：[LoongArch AI Agent 工具版本统计](../../stats/ai-agent_versions.md)
 - **支持 ABI**：支持 ABI1.0 | ABI2.0
 
