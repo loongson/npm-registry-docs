@@ -18,6 +18,7 @@
 ### AI 编程 IDE 与桌面客户端
 
 - [LoongArch上DeepSeek Harness桌面版使用指南](./ai-agent/LoongArch上DeepSeek%20Harness桌面版使用指南.md)
+- [LoongArch上OpenCode桌面版使用指南](./ai-agent/LoongArch上OpenCode桌面版使用指南.md)
 - [LoongArch上Orca使用指南](./ai-agent/LoongArch上Orca使用指南.md)
 - [LoongArch上Qoder使用指南](./ai-agent/LoongArch上Qoder使用指南.md)
 - [LoongArch上ZCode使用指南](./ai-agent/LoongArch上ZCode使用指南.md)
